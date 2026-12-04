@@ -173,7 +173,7 @@ def home():
 
 @app.get("/favicon.ico")
 def favicon():
-    return send_from_directory(app.static_folder, "favicon.png", mimetype="image/png")
+    return send_from_directory(app.static_folder, "favicon.jpg", mimetype="image/jpg")
 
 
 @app.get("/health")
