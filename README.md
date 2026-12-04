@@ -370,7 +370,7 @@ GitHub Pages will **not** work, because this app needs a Python server. Use any 
 
 <div align="center">
 
-**Built by Hiten Ghoghari** · [YouTube](https://www.youtube.com/channel/UCX8oIhZKjxfLQODN-qMtaug) · [GitHub](https://github.com/<your-username>)
+**Built by Hiten Ghoghari** · [LinkedIn](www.linkedin.com/in/hitenghoghari) · [GitHub](https://github.com/HitenGhoghari)
 
 *If this project helped you, give it a ⭐*
 
