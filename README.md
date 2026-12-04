@@ -6,7 +6,7 @@
 
 Upload your photo and a photo of a top. An AI puts the top on you in about 30–90 seconds.
 
-![Python](https://img.shields.io/badge/Python-3.9+-1b2f4b?style=for-the-badge&logo=python&logoColor=f2b705)
+![Python](https://img.shields.io/badge/Python-3.10+-1b2f4b?style=for-the-badge&logo=python&logoColor=f2b705)
 ![Flask](https://img.shields.io/badge/Flask-3.x-1b2f4b?style=for-the-badge&logo=flask&logoColor=f2b705)
 ![Model](https://img.shields.io/badge/Model-IDM--VTON-1b2f4b?style=for-the-badge&logo=huggingface&logoColor=f2b705)
 ![License](https://img.shields.io/badge/Model%20license-CC%20BY--NC--SA%204.0-f2b705?style=for-the-badge&labelColor=1b2f4b)
@@ -113,7 +113,7 @@ The HF token stays on the server. The browser never sees it.
 
 ## 🚀 Run it on your computer
 
-**You need:** Python 3.9 or newer, and a free [Hugging Face](https://huggingface.co) account.
+**You need:** Python 3.10 or newer, and a free [Hugging Face](https://huggingface.co) account.
 
 **1. Get the code**
 
