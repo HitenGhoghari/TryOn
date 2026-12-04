@@ -8,7 +8,7 @@ import uuid
 from pathlib import Path
 
 from dotenv import load_dotenv
-from flask import Flask, jsonify, render_template, request
+from flask import Flask, jsonify, render_template, request, send_from_directory
 from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
 from gradio_client import Client, handle_file
@@ -169,6 +169,11 @@ def sample_tops():
 @app.get("/")
 def home():
     return render_template("index.html", samples=sample_tops(), rate_limit=RATE_LIMIT)
+
+
+@app.get("/favicon.ico")
+def favicon():
+    return send_from_directory(app.static_folder, "favicon.png", mimetype="image/png")
 
 
 @app.get("/health")

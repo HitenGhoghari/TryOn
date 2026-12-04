@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-  <link rel="icon" type="image/x-icon" href="/favicon.jpg">
+  <link rel="icon" type="image/jpeg" href="{{ url_for('static', filename='favicon.jpg') }}">
 </head>
 <body>
   <header class="site-header">
@@ -112,7 +112,7 @@
       <div class="controls">
         <div class="field">
           <label for="description">Describe the top <span class="optional">(optional, helps the AI)</span></label>
-          <input id="description" name="description" type="text" maxlength="200" placeholder="Example: red t-shirt with long sleeves" autocomplete="off">
+          <input id="description" name="description" type="text" maxlength="200" placeholder="Example: red t-shirt with long sleeves or palce that cloth title name from amazon." autocomplete="off">
         </div>
         <button type="submit" class="btn btn--primary" id="submit" disabled>Try on</button>
         <label class="consent">
